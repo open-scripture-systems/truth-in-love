@@ -32,7 +32,7 @@ as a starting point for others to change, not as a finished product or a standar
   choice. Read the passages and change the list.
 - **Not a check on truth of Bible quotations.** It cites references only. For checking that a reference
   exists and a quotation matches the text, see the separate project
-  [chapter-and-verse](https://github.com/VadneyK/chapter-and-verse).
+  [chapter-and-verse](https://github.com/open-scripture-systems/chapter-and-verse).
 - **Not proven.** There is no study showing it makes anyone more truthful or more loving. A phrase list
   cannot read a heart, and a model can miss things or be wrong.
 
@@ -83,7 +83,7 @@ computer and send nothing anywhere. This repo collects nothing.
 
 ## Feedback
 
-Please [open an issue](https://github.com/VadneyK/truth-in-love/issues): a verse used out of context, a
+Please [open an issue](https://github.com/open-scripture-systems/truth-in-love/issues): a verse used out of context, a
 principle that is missing or wrong, a check that misfired, or a question. Corrections from pastors are
 especially welcome. Nothing here collects data, so issues are the only way the author hears what helps.
 
