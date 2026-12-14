@@ -90,3 +90,7 @@ especially welcome. Nothing here collects data, so issues are the only way the a
 ## Licence
 
 MIT. Scripture references link to the Berean Standard Bible (public domain). No Bible text is included.
+
+## 日本語
+
+下書きやお金の一歩を、行動の前に AI アシスタントに確かめさせるための、聖書にもとづく原則とプロンプトです。
