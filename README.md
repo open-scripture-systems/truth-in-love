@@ -3,7 +3,7 @@
 A small set of written principles, prompts and two scripts that make an AI assistant check what you are
 about to send, and what you are about to spend, against Scripture as you read it. It suggests. You decide.
 
-> Speaking the truth in love (Ephesians 4:15).
+> "...speaking the truth in love..." (Ephesians 4:15, Berean Standard Bible)
 
 It was written by one Christian software engineer for his own daily use. It has had one user. It is offered
 as a starting point for others to change, not as a finished product or a standard.
